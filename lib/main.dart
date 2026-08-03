@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_1/HomePage.dart';
 
 void main() {
-  runApp(const Princial());
+  runApp(const Principal());
 }
 
-class Princial extends StatelessWidget {
-  const Princial({super.key});
+class Principal extends StatelessWidget {
+  const Principal({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Container();
+    return MaterialApp(home: HomePage(), debugShowCheckedModeBanner: false);
   }
 }
